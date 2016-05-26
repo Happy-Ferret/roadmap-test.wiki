@@ -1,1 +1,1 @@
-```Test sidebar```
+[Test](https://github.com/Happy-Ferret/roadmap-test/wiki/Test-Page) <img src="https://github.com/favicon.ico" width="48">
